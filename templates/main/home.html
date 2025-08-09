@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AeSop Paralegal and Courier App</title>
+    <link rel="stylesheet" href="/static/css/style.css" />
+    <style>
+      /* Modern legal theme styles */
+      body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f7f9fc;
+        color: #2c3e50;
+        margin: 0;
+        padding: 0;
+      }
+      .container {
+        max-width: 960px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+      }
+      header {
+        background-color: #34495e;
+        color: #ecf0f1;
+        padding: 1rem 0;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      }
+      header h1 {
+        margin: 0;
+        font-weight: 600;
+        letter-spacing: 1.5px;
+        font-size: 1.8rem;
+      }
+      nav {
+        margin-top: 0.5rem;
+        font-weight: 500;
+      }
+      nav a {
+        color: #ecf0f1;
+        text-decoration: none;
+        margin-right: 1rem;
+        transition: color 0.3s ease;
+      }
+      nav a:hover {
+        color: #1abc9c;
+      }
+      main {
+        background-color: #fff;
+        padding: 2rem;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      }
+      main h1 {
+        font-weight: 700;
+        font-size: 2.4rem;
+        margin-bottom: 0.5rem;
+        color: #34495e;
+      }
+      main p {
+        font-size: 1.1rem;
+        margin-bottom: 1.5rem;
+        color: #7f8c8d;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+      ul li {
+        background-color: #1abc9c;
+        padding: 0.7rem 1.2rem;
+        border-radius: 4px;
+        transition: background-color 0.3s ease;
+      }
+      ul li a {
+        color: white;
+        font-weight: 600;
+        text-decoration: none;
+        display: block;
+      }
+      ul li:hover {
+        background-color: #16a085;
+      }
+      footer {
+        text-align: center;
+        padding: 1rem 0;
+        color: #95a5a6;
+        font-size: 0.9rem;
+        margin-top: 2rem;
+      }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>AeSop Paralegal and Courier Web App</h1>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/auth/login">Login</a>
+                <a href="/auth/logout">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1>Welcome!</h1>
+            <p>Your trusted platform for paralegal, courier, and legal support services.</p>
+
+            <ul>
+                <li><a href="/client/intake">Client Intake</a></li>
+                <li><a href="/admin/">Admin Dashboard</a></li>
+                <li><a href="/admin/attorneys">Attorneys</a></li>
+                <li><a href="/admin/paralegals">Paralegals</a></li>
+                <li><a href="/admin/couriers">Couriers</a></li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 AeSop Paralegal and Courier App</p>
+        </div>
+    </footer>
+</body>
+</html>
